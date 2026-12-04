@@ -1,0 +1,195 @@
+<?php
+
+return [
+    'dynamic_content' => [
+        'tools' => [
+            'title' => 'Advice & Tools',
+            'visible' => true,
+            'items' => [
+                [
+                    'icon' => 'las la-chart-line',
+                    'title' => 'Rates & Trends',
+                    'description' => "Stay updated with prices\nUnderstand property movement\nCompare areas easily",
+                    'link_text' => 'View More',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'icon' => 'las la-book',
+                    'title' => 'Research Insights',
+                    'description' => "Get expert-driven reports\nRead deep market analysis\nMake informed decisions",
+                    'link_text' => 'View More',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'icon' => 'las la-coins',
+                    'title' => 'Investment Hotspot',
+                    'description' => "Explore high-demand areas\nSpot growth opportunities\nInvest with confidence",
+                    'link_text' => 'View More',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'icon' => 'las la-calculator',
+                    'title' => 'EMI Calculator',
+                    'description' => "Calculate loan payments\nPlan monthly budgets\nStay financially ready",
+                    'link_text' => 'View More',
+                    'url' => '/proparty-list',
+                ],
+            ],
+        ],
+        'guide' => [
+            'title' => 'Your Real Estate Guide',
+            'industry_title' => 'Industry Insights',
+            'industry_items' => [
+                [
+                    'icon' => 'las la-file-alt',
+                    'title' => 'Ready Reckoner Rate - What Does it Mean and How to Calculate It?',
+                    'url' => 'javascript:void(0)',
+                ],
+                [
+                    'icon' => 'las la-play-circle',
+                    'title' => 'Occupancy Certificate (OC) - Meaning, Documents Required, and Importance',
+                    'url' => 'javascript:void(0)',
+                ],
+                [
+                    'icon' => 'las la-file-alt',
+                    'title' => 'Sale Deed: Meaning, Format, and Components of a Sale Deed',
+                    'url' => 'javascript:void(0)',
+                ],
+                [
+                    'icon' => 'las la-file-alt',
+                    'title' => 'Vadodara’s Digital Move: Everything You Need to Know About Online Rent Agreement in Vadodara',
+                    'url' => 'javascript:void(0)',
+                ],
+                [
+                    'icon' => 'las la-file-alt',
+                    'title' => 'Hardik Pandya House Address, Price, Inside Photos and More',
+                    'url' => 'javascript:void(0)',
+                ],
+            ],
+            'industry_link_text' => 'See All',
+            'industry_link_url' => 'javascript:void(0)',
+            'legal_title' => 'Legal Updates',
+            'legal_link_text' => 'See All',
+            'legal_link_url' => '/blog-list',
+            'explore_text' => 'Explore Services',
+            'explore_url' => 'javascript:void(0)',
+        ],
+        'property_snapshot' => [
+            'title' => 'About 99 Hogar',
+            'description' => 'property-site is an online platform where real estate trade is taking place in a much faster and newer manner. We not just help you with finding the ideal real estate, but also ensure that your buying journey is as smooth as it can be. We understand that while buying or renting a property, there are a lot of factors to be taken into consideration, like the locality, preferred area, budget, amenities, and a lot more. property-site is the destination where you will end up finding the best suitable property available across India. Whether you are looking for a rented property or planning to build your dream abode, you can find anything and everything in real estate at our portal. We offer residential and commercial property listings for both sale and rent across the country. If you wish to make property investment in top cities, we present detailed information of various properties on sale, upcoming projects by renowned builders, budget residential apartments, commercial spaces, shops, etc. across cities like Bangalore, Pune, Mumbai, New Delhi, Chennai, Hyderabad, Kolkata, Noida, Gurgaon and many more. A wide variety of listing that is advertised here gives you an excellent overview of all property available in the area you are considering. Whether you are hunting for residential property, agricultural property, your next business set up, or an office space, property-site aims at providing you the largest number of listing options in your preferred area to choose from.',
+            'read_more_text' => 'Read more',
+            'read_less_text' => 'Read less',
+            'items' => [
+                [
+                    'metric' => 'low_budget_flats',
+                    'count' => '1650+',
+                    'title' => 'Low Budget Flats',
+                    'location' => 'in Ahmedabad',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'metric' => 'properties_for_sale',
+                    'count' => '4874+',
+                    'title' => 'Properties for Sale',
+                    'location' => 'in Ahmedabad',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'metric' => 'agents',
+                    'count' => '161+',
+                    'title' => 'Residential Property',
+                    'location' => 'Agents in Ahmedabad',
+                    'url' => '/agents-list',
+                ],
+                [
+                    'metric' => 'residential_projects',
+                    'count' => '3680+',
+                    'title' => 'Residential Projects',
+                    'location' => 'in Ahmedabad',
+                    'url' => '/proparty-list',
+                ],
+            ],
+        ],
+        'localities' => [
+            'title' => 'Top Localities in Ahmedabad',
+            'items' => [
+                [
+                    'name' => 'Maninagar',
+                    'price_range' => '₹3,100 - ₹15,200 per sqft',
+                    'rating' => '4.0',
+                    'review_count' => '254',
+                    'image' => 'new_theme/images/img_1.jpg',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'name' => 'Naranpura',
+                    'price_range' => '₹4,800 - ₹19,500 per sqft',
+                    'rating' => '4.3',
+                    'review_count' => '310',
+                    'image' => 'new_theme/images/img_5.jpg',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'name' => 'Vastrapur',
+                    'price_range' => '₹6,000 - ₹26,000 per sqft',
+                    'rating' => '4.6',
+                    'review_count' => '475',
+                    'image' => 'new_theme/images/img_4.jpg',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'name' => 'Gota',
+                    'price_range' => '₹3,400 - ₹14,800 per sqft',
+                    'rating' => '3.9',
+                    'review_count' => '192',
+                    'image' => 'new_theme/images/img_3.jpg',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'name' => 'Chandkheda',
+                    'price_range' => '₹2,900 - ₹13,200 per sqft',
+                    'rating' => '3.8',
+                    'review_count' => '165',
+                    'image' => 'new_theme/images/img_2.jpg',
+                    'url' => '/proparty-list',
+                ],
+                [
+                    'name' => 'Ambawadi',
+                    'price_range' => '₹5,200 - ₹21,700 per sqft',
+                    'rating' => '4.4',
+                    'review_count' => '338',
+                    'image' => 'new_theme/images/img_1.jpg',
+                    'url' => '/proparty-list',
+                ],
+            ],
+        ],
+        'encyclopedia' => [
+            'title' => 'Encyclopedia For All New Projects',
+            'image' => 'new_theme/images/hero_bg_3.jpg',
+            'features' => [
+                [
+                    'icon' => 'la la-folder-open',
+                    'title' => 'Directory for All New Projects',
+                    'description' => 'Explore a comprehensive list of newly launched projects with complete details and updates to help you make informed decisions.',
+                ],
+                [
+                    'icon' => 'la la-file-alt',
+                    'title' => 'All Reports from RERA',
+                    'description' => 'Access authentic reports from RERA to verify project approvals, progress, and compliance with regulatory standards.',
+                ],
+                [
+                    'icon' => 'la la-user-check',
+                    'title' => 'Expert Reviews & Advice',
+                    'description' => 'Get insights and recommendations from property experts to help you choose the best investment or home options.',
+                ],
+                [
+                    'icon' => 'la la-line-chart',
+                    'title' => 'Market Trends & Analytics',
+                    'description' => 'Stay updated with the latest market trends, price movements, and analytics to make strategic property decisions.',
+                ],
+            ],
+            'button_text' => 'View all new projects',
+            'button_url' => '/proparty-list',
+        ],
+    ],
+];

@@ -1,0 +1,94 @@
+@extends('layouts.blank')
+@section('title')
+Login with Otp
+@endsection
+@section('content')
+<style>
+    .authentication-wrapper.authentication-basic .authentication-inner {
+    position: unset !important;
+    max-inline-size: unset !important;
+}
+.inner_log form {
+    width: 100% !important;
+}
+.verify-up-content {    
+    padding: 0 0 0 45px;
+}
+.authentication-wrapper_.authentication-basic_ {
+    width: 100% !important;
+}
+@media (max-width: 991px) { 
+.verify-up-content {
+    padding: 0;
+}
+}
+</style>
+<div class="log-wrapper" style="background-image: url('new_theme/images/img_3.jpg');">
+<div class="authentication-wrapper_ authentication-basic_ ">
+    <div class="authentication-inner_ py-4">
+         <div class="inner_log">
+            <div class="image-holder">
+                <img src="new_theme/images/img_3.jpg" alt="Galaxy Heights" class="img-fluid">
+            </div>
+        <!--  Two Steps Verification -->
+          <div class="form-forget">
+
+
+        <div class="card-verf">
+            <div class="card-body-verf">
+
+                 <div class="verify-up-content">
+
+                     <h4 class="mb-1 pt-2">
+                         Verify Your Account
+                        </h4>
+                        <p class="text-start mb-4">
+                            OTP is sent on your Email Address.
+                        </p>
+                        {{ view('common/message_alert') }}
+                        <p class="mb-2 fw-semibold">Type your 6 digit OTP</p>
+                    </div>
+                    <form id="ajax-form" action="{{route('site/verify-account-process')}}" method="post">
+                        {{ csrf_field() }}
+                        <input type="hidden" name="code" value="{{$code}}">
+                        <div class="mb-3">
+                            <label class="form-label">OTP <span class="text-danger">*</span></label>
+                            <input name="otp" type="number" class="form-control" required maxlength="4" minlength="4" autofocus />
+                        </div>
+                        <button class="btn btn-primary d-grid w-100 mb-3">Submit</button>
+                        <div class="text-center">
+                            Didn't get the code?
+                            <a href="javascript:void(0)" onclick="resendOtp()" id="resend-otp-link">Resend</a>
+                        </div>
+                    </form>
+             </div>
+                 </div>
+        </div>
+        <!-- / Two Steps Verification -->
+    </div>     
+     </div>
+</div>
+</div>
+
+
+
+
+@endsection
+@push('scripts')
+<script type="text/javascript">
+    $(document).ready(function() {
+        $('#ajax-form').validate({
+            submitHandler: function(form) {
+                app.ajaxForm(form);
+            }
+        });
+    });
+
+    function resendOtp() {
+        app.ajaxPost("{{ route('auth/resend-otp') }}", {
+            type: 'verify_account',
+            code: '{{$code}}'
+        })
+    }
+</script>
+@endpush
