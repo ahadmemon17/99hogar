@@ -795,18 +795,10 @@ if (isset($_GET['partial']) && $_GET['partial']) {
           });
         });
 
-        window.scrollToFilter = function (filterType) {
-          if (filterType !== 'sort') return;
-          var sortControl = document.querySelector('.seprate-tabs-sortby--title');
-          if (!sortControl) return;
-          sortControl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          sortControl.click();
-        };
-
         document.querySelector('.sort-filter').addEventListener('click', function (event) {
           event.preventDefault();
           event.stopPropagation();
-          window.scrollToFilter('sort');
+          document.getElementById('openModal').click();
         });
       })();
     </script>
