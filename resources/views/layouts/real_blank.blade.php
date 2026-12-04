@@ -409,7 +409,7 @@ if (isset($_GET['partial']) && $_GET['partial']) {
           </a>
         </li>
         <li>
-          <a href="javascript:void(0);" class="sort-filter" onclick="scrollToFilter('sort')">
+          <a href="javascript:void(0);" class="sort-filter">
             <span class="la la-filter"></span><span>Sort/Filter</span>
           </a>
         </li>
@@ -802,6 +802,12 @@ if (isset($_GET['partial']) && $_GET['partial']) {
           sortControl.scrollIntoView({ behavior: 'smooth', block: 'center' });
           sortControl.click();
         };
+
+        document.querySelector('.sort-filter').addEventListener('click', function (event) {
+          event.preventDefault();
+          event.stopPropagation();
+          window.scrollToFilter('sort');
+        });
       })();
     </script>
     @endif
